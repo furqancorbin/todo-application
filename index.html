@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="description" content="A todo app">
+<title>My daily task</title>
+
+</head>
+<body>
+	<header><h1>My Daily Task</h1> </header>
+	<main class="app">
+		<h2>MY Tasks</h2>
+		<form class="addtask">
+			<h2>Add New Task</h2>
+	<div class="input">
+		<label for="title">TASK Name</label>
+<input id="title" type="text" placeholder="Task name" required="">
+	</div>
+		<div class="input">
+<label for="dueDate">Due date</label>
+<input type="date" name="dueDate" id="dueDate" value="" />
+	</div>
+		<div class="input">
+<label for="priority">Priority</label>
+<select name="priority" id="priority">
+	<option value="high">High</option>
+	<option value="medium">Medium</option>
+	<option value="low">Low</option>
+		</select>
+		</div>
+	<button type="submit">Add Task</button>
+</form>
+<div class="filters"><button class="grey">All</button><button>Active</button><button class="success">Completed</button></div>
+<ol id="list">
+  <li>
+    <input type="checkbox" class="check">
+    <span class="title">Complete Todo Assignment</span>
+    <div class="extra">
+      <span class="tag high">High</span>
+      <span class="due">27 Dec 2026</span>
+    </div>
+    <div class="buttons">
+      <button class="edit">Edit</button>
+      <button class="delete">Delete</button>
+    </div>
+  </li>
+
+  <li>
+    <input type="checkbox" class="check">
+    <span class="title">Push Project on GitHub</span>
+    <div class="extra">
+      <span class="tag high">High</span>
+      <span class="due">28 Dec 2026</span>
+    </div>
+    <div class="buttons">
+      <button class="edit">Edit</button>
+      <button class="delete">Delete</button>
+    </div>
+  </li>
+
+  <li>
+    <input type="checkbox" class="check">
+    <span class="title">Learn Flexbox and Media Queries</span>
+    <div class="extra">
+      <span class="tag medium">Medium</span>
+      <span class="due">29 Dec 2026</span>
+    </div>
+    <div class="buttons">
+      <button class="edit">Edit</button>
+      <button class="delete">Delete</button>
+    </div>
+  </li>
+
+  <li>
+    <input type="checkbox" class="check" checked>
+    <span class="title">Design Todo Page Layout</span>
+    <div class="extra">
+      <span class="tag medium">Medium</span>
+      <span class="due">26 Dec 2026</span>
+    </div>
+    <div class="buttons">
+      <button class="edit">Edit</button>
+      <button class="delete">Delete</button>
+    </div>
+  </li>
+
+  <li>
+    <input type="checkbox" class="check" checked>
+    <span class="title">Buy Notebook</span>
+    <div class="extra">
+      <span class="tag low">Low</span>
+      <span class="due">25 Dec 2026</span>
+    </div>
+    <div class="buttons">
+      <button class="edit">Edit</button>
+      <button class="delete">Delete</button>
+    </div>
+  </li>
+</ol>
+	</main>
+
+</body>
+</html>
